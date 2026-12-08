@@ -19,9 +19,9 @@ question stands: are all those AI-generated tests actually effective?
 As our team industrializes software delivery, we want to be in a
 position to give a decent answer. LLMs have been rather useful to push
 into the 90-95% code coverage range across repos. But that metric has
-well known limits: it only considers unit and some integration tests,
-and knowing that a test runs through a section of code doesn’t tell if a
-bug will make the test fail.
+well known limits: it's scoped to unit and some integration tests, and
+knowing that a test runs through a section of code doesn’t tell if a bug
+will make the test fail.
 
 Industrial engineering met this problem long before software did. In
 manufacturing, you don’t trust an inspection stage because it says
