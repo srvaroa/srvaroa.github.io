@@ -1,3 +1,9 @@
+html {
+  /* Stop mobile browsers from enlarging text in some blocks only */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
 body {
   max-width: 800px;
   margin: 0px auto;
