@@ -191,3 +191,34 @@ core of practices that should be well covered in advance. That includes
 some amount of unit / integration tests, and most importantly e2e,
 canaries and long-running tests that exercise the system in conditions
 as close to production as possible, or production itself.
+
+## Further reading
+
+- **Thoughtworks Technology Radar, vol. 35 (Nov 2026): [Mutation
+  testing](https://www.thoughtworks.com/radar/techniques/mutation-testing)**
+  moved to "adopt" on the argument that AI assistants make coverage easy
+  to inflate with shallow tests, which is the problem we set out to
+  measure.
+- **Birgitta Böckeler, [Maintainability sensors for coding
+  agents](https://martinfowler.com/articles/sensors-for-coding-agents.html)**
+  (martinfowler.com, May 2026). Published earlier this year, and
+  supporting the case for tools to complement code coverage.
+- **Petrović, Ivanković, Fraser and Just, [Practical Mutation Testing at
+  Scale: A view from Google](https://arxiv.org/abs/2102.11378)** (IEEE
+  TSE, 2021).  Google also hit the resource intensiveness problem. At
+  their scale, our solution of a nightly run doesn't work. They went for
+  checking only lines changed in each change set.
+- **Mark Harman and others (Meta), [LLM-powered bug
+  catchers](https://engineering.fb.com/2025/02/05/security/revolutionizing-software-testing-llm-powered-bug-catchers-meta-ach/)**
+  (FSE 2025, [paper](https://arxiv.org/abs/2501.12862)). Meta generates
+  mutants first and then asks an LLM for tests that kill them. A similar
+  approach to us, at a much larger scale.
+- **Laura Inozemtseva and Reid Holmes, [Coverage Is Not Strongly
+  Correlated with Test Suite
+  Effectiveness](https://cs.ubc.ca/~rtholmes/papers/icse_2014_inozemtseva.pdf)**
+  (ICSE 2014). In our case coverage and efficacy were high (both
+  above 90%), but we could only prove it after we ran the mutation tests.
+- **Kent Beck, [Genie Wants to
+  Leap](https://tidyfirst.substack.com/p/genie-wants-to-leap)** (Tidy
+  First?, May 2025). Agents can "fix" tests by deleting assertions.
+  Mutation runs are one way to notice.
